@@ -1,0 +1,29 @@
+{
+  "name": "my-first-plugin",
+  "displayName": "Simple Motivator", 
+  "description": "Мотивационный плагин для разработчиков",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:simple-motivator.countLines",
+    "onCommand:simple-motivator.motivate"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "simple-motivator.countLines",
+        "title": "Count Lines: Подсчитать строки в файле"
+      },
+      {
+        "command": "simple-motivator.motivate", 
+        "title": "Motivate: Получить мотивацию"
+      }
+    ]
+  }
+}
